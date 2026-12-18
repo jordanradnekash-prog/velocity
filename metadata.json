@@ -1,0 +1,6 @@
+{
+  "name": "VELOCITY — First-Person Sportbike Highway Simulator",
+  "description": "High-speed 3D first-person sportbike highway simulator featuring realistic motorcycle physics, detailed cockpits, dynamic traffic, weather, procedural engine audio, and a full customization garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
